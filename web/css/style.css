@@ -1,0 +1,339 @@
+
+/*To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+
+ 
+    Created on : Nov 21, 2025, 12:16:35 AM
+    Author     : User*/
+
+/*
+/* 
+    Modern CSS for Personal Profile Web Application
+    - Warm color scheme without blue
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fef7ed 0%, #fdf2f8 100%);
+    color: #374151;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.app-container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 40px);
+}
+
+.app-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+.app-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #c2410c;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.app-header p {
+    color: #6b7280;
+    font-size: 1.1rem;
+}
+
+.form-container, .profile-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    margin-bottom: 20px;
+    flex-grow: 1;
+    border: 1px solid #f3f4f6;
+}
+
+.progress-bar {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.progress-step {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 10px;
+    font-weight: 600;
+    color: #9ca3af;
+    transition: all 0.3s ease;
+}
+
+.progress-step.active {
+    background: #ea580c;
+    color: white;
+}
+
+h2 {
+    color: #ea580c;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 15px;
+    color: #9ca3af;
+    z-index: 1;
+    font-size: 1.1rem;
+}
+
+.input-group input, .input-group textarea {
+    width: 100%;
+    padding: 15px 15px 15px 50px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #fafafa;
+}
+
+.input-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.input-group input:focus, .input-group textarea:focus {
+    outline: none;
+    border-color: #f97316;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1);
+}
+
+.input-group.focused .input-icon {
+    color: #ea580c;
+}
+
+.input-group input.error, .input-group textarea.error {
+    border-color: #dc2626;
+}
+
+.form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #ea580c, #f97316);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #c2410c, #ea580c);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(234, 88, 12, 0.3);
+}
+
+.btn-secondary {
+    background: #f3f4f6;
+    color: #374151;
+    border: 1px solid #e5e7eb;
+}
+
+.btn-secondary:hover {
+    background: #e5e7eb;
+    transform: translateY(-2px);
+}
+
+.success-message {
+    text-align: center;
+    padding: 30px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+    border: 1px solid #f3f4f6;
+}
+
+.success-message i {
+    font-size: 4rem;
+    color: #16a34a;
+    margin-bottom: 15px;
+}
+
+.success-message h2 {
+    color: #16a34a;
+    margin-bottom: 10px;
+}
+
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.profile-field {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 15px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    border: 1px solid #f3f4f6;
+}
+
+.profile-field:hover {
+    background: #fef7ed;
+    border-color: #fed7aa;
+}
+
+.profile-field.full-width {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.field-icon {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #ea580c, #f97316);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+}
+
+.field-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.field-label {
+    font-weight: 600;
+    color: #ea580c;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+}
+
+.field-value {
+    color: #374151;
+    word-break: break-word;
+    line-height: 1.5;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.app-footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .app-header h1 {
+        font-size: 2rem;
+    }
+    
+    .form-container, .profile-card {
+        padding: 20px;
+    }
+    
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    .profile-field {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .field-icon {
+        margin-bottom: 10px;
+    }
+}
+
+/* Animation for form submission */
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(20px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+.form-container, .profile-card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Additional warm accent colors */
+.profile-field:nth-child(2n) .field-icon {
+    background: linear-gradient(135deg, #d97706, #f59e0b);
+}
+
+.profile-field:nth-child(3n) .field-icon {
+    background: linear-gradient(135deg, #b45309, #d97706);
+}
+
+/* Hover effects for profile fields */
+.profile-field:hover .field-icon {
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
